@@ -1,0 +1,209 @@
+{
+  "pokemons": [
+    {
+      "id": 1,
+      "name": "Bulbizarre",
+      "life": 25,
+      "damage": 5,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/001.png",
+      "types": [
+        "Plante",
+        "Poison"
+      ],
+      "created": "2024-08-16T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Salamèche",
+      "life": 28,
+      "damage": 6,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/004.png",
+      "types": [
+        "Feu"
+      ],
+      "created": "2024-08-16T00:00:00Z"
+    },
+    {
+      "id": 3,
+      "name": "Carapuce",
+      "life": 21,
+      "damage": 4,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/007.png",
+      "types": [
+        "Eau"
+      ],
+      "created": "2024-08-16T00:00:00Z"
+    },
+    {
+      "id": 5,
+      "name": "Roucool",
+      "life": 30,
+      "damage": 7,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/016.png",
+      "types": [
+        "Normal",
+        "Vol"
+      ],
+      "created": "2024-08-16T00:00:00Z"
+    },
+    {
+      "id": 6,
+      "name": "Rattata",
+      "life": 18,
+      "damage": 6,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/019.png",
+      "types": [
+        "Normal"
+      ],
+      "created": "2024-08-16T00:00:00Z"
+    },
+    {
+      "id": 7,
+      "name": "Piafabec",
+      "life": 14,
+      "damage": 5,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/021.png",
+      "types": [
+        "Normal",
+        "Vol"
+      ],
+      "created": "2024-08-16T00:00:00Z"
+    },
+    {
+      "id": 8,
+      "name": "Abo",
+      "life": 16,
+      "damage": 4,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/023.png",
+      "types": [
+        "Poison"
+      ],
+      "created": "2024-08-16T00:00:00Z"
+    },
+    {
+      "id": 9,
+      "name": "Pikachu",
+      "life": 21,
+      "damage": 7,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/025.png",
+      "types": [
+        "Electrik"
+      ],
+      "created": "2024-08-16T00:00:00Z"
+    },
+    {
+      "id": 10,
+      "name": "Sabelette",
+      "life": 19,
+      "damage": 3,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/027.png",
+      "types": [
+        "Normal"
+      ],
+      "created": "2024-08-16T00:00:00Z"
+    },
+    {
+      "id": 11,
+      "name": "Mélofée",
+      "life": 25,
+      "damage": 5,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/035.png",
+      "types": [
+        "Fée"
+      ],
+      "created": "2024-08-16T00:00:00Z"
+    },
+    {
+      "id": 12,
+      "name": "Groupix",
+      "life": 17,
+      "damage": 8,
+      "picture": "https://assets.pokemon.com/assets/cms2/img/pokedex/detail/037.png",
+      "types": [
+        "Feu"
+      ],
+      "created": "2024-08-16T00:00:00Z"
+    },
+    {
+      "name": "Herbizarre",
+      "picture": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/002.png",
+      "life": 40,
+      "damage": 10,
+      "types": [
+        "Plante",
+        "Poison"
+      ],
+      "created": "2025-09-14T16:23:55.220Z",
+      "id": 13
+    },
+    {
+      "name": "Florizarre",
+      "picture": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/003.png",
+      "life": 10,
+      "damage": 1,
+      "types": [
+        "Poison",
+        "Plante"
+      ],
+      "created": "2025-09-14T16:26:13.667Z",
+      "id": 14
+    },
+    {
+      "name": "Reptincel",
+      "picture": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/005.png",
+      "life": 10,
+      "damage": 1,
+      "types": [
+        "Feu"
+      ],
+      "created": "2025-09-14T16:27:08.892Z",
+      "id": 15
+    },
+    {
+      "name": "Dracaufeu",
+      "picture": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/006.png",
+      "life": 40,
+      "damage": 10,
+      "types": [
+        "Feu",
+        "Vol"
+      ],
+      "created": "2025-09-14T16:28:07.957Z",
+      "id": 16
+    },
+    {
+      "name": "Carabaffe",
+      "picture": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/008.png",
+      "life": 10,
+      "damage": 1,
+      "types": [
+        "Eau"
+      ],
+      "created": "2025-09-14T16:28:56.640Z",
+      "id": 17
+    },
+    {
+      "name": "Tortank",
+      "picture": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/009.png",
+      "life": 10,
+      "damage": 1,
+      "types": [
+        "Eau"
+      ],
+      "created": "2025-09-14T16:29:40.447Z",
+      "id": 18
+    },
+    {
+      "name": "Nosferapti",
+      "picture": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/041.png",
+      "life": 10,
+      "damage": 1,
+      "types": [
+        "Poison",
+        "Vol"
+      ],
+      "created": "2025-09-15T08:32:11.777Z",
+      "id": 19
+    }
+  ]
+}
